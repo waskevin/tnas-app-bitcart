@@ -1,0 +1,9 @@
+services:
+  bitcart:
+    image: 
+bitcart/bitcart
+:
+stable
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai

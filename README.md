@@ -45,7 +45,6 @@ docker run -d --name bitcart --restart unless-stopped -e TZ=Asia/Shanghai bitcar
 - 上游：https://bitcart.ai
 - 镜像：https://hub.docker.com/r/bitcart/bitcart
 
-
 ## 仓库文件
 
 - README.md：项目说明与双架构部署说明。
